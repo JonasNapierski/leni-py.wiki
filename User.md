@@ -19,3 +19,9 @@ This information must be entered by hand.
  - [username] 
  - [uuid]
  - [password_hash] must be a md5 hash
+
+# File 
+the new user must be saved under this path.
+```
+ ./data/users/[uuid].json
+```
