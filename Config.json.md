@@ -1,4 +1,4 @@
-#Default Config.json
+# Default Config.json
 ```json
 {
     "host": "0.0.0.0",
