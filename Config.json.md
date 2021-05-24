@@ -1,0 +1,9 @@
+#Default Config.json
+```json
+{
+    "host": "0.0.0.0",
+    "port": 6248,
+    "language": "DE",
+    "token_file": "./tokens.json"
+}
+```
