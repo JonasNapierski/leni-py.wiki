@@ -1,0 +1,21 @@
+Due to the current version of Leni, there is not yet a nice way to create users, so they still have to be created manually.
+
+Here is the default configuration:
+
+```json
+{
+    "displayname": "[username]",
+    "password_hash": "[password_hash]",
+    "path": "./data/",
+    "tokens": [
+
+    ],
+    "user_path": "./data/config/[uuid]",
+    "uuid": "[uuid]"
+}
+```
+
+This information must be entered by hand.
+ - [username] 
+ - [uuid]
+ - [password_hash] must be a md5 hash
