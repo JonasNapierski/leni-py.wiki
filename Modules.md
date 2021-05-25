@@ -63,6 +63,9 @@ Step 5: create the main python file.
 > a module return an json object.
 ```python
 def exec(msg, user):
+  .
+  .
+  .
   return {}
 ```
 > the json object  should contain:
