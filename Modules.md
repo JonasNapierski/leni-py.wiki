@@ -2,7 +2,7 @@
 Modules in Leni are a key element. They are more then just a simple bridge between your favorite apps or websites. Leni learns with every module. Your language will be processed to find the right module for the task, if you have it installed. 
 
 ## Installing
-Installing a Module is in the current state of Leni a little bit spooky, but we are thinking about a solution (maybe a ModuleStore?). The installation of modules is done in 3 simple steps:    
+In the current state of Leni the installtion process of a Module is  a little bit spooky, but we are thinking about a solution (maybe a ModuleStore?). The installation of modules is done in 3 simple steps:    
 
 Step 1: make a modules folder
 ```
