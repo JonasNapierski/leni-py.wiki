@@ -1,4 +1,12 @@
-Due to the current version of Leni, there is not yet a nice way to create users, so they still have to be created manually.
+
+## Create a User via Admin-Console
+You can create a user by typing this cmd:
+```
+$ user create [name] [password]
+```
+Now you have successfully created one user
+
+## Manually
 
 Here is the default configuration:
 
