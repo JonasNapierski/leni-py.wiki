@@ -50,25 +50,41 @@ $ cd [module-name]
 
 Step 4: create a file with the name `module.json` and fill in your information.
 > `main` points to the main python file in your module.
-```json
+```
 {
-    "main": "",
-    "description": "",
-    "author": "",
-    "DE": [],
-    "EN": []
+    "main": [str],
+    "description": [str],
+    "author": [str],
+    "commands": [
+            {
+                "command-name":  [str],
+                "language: [str],
+                "examples":  [
+                   ...
+                ]
+            }
+        ]
 }
 ```
+You can have as many Commands as you like.
+
 Step 5: create the main python file.
 > a module return an json object.
 ```python
-def exec(msg, user):
+
+def exec(msg, user, predicted_cmd):
   .
   .
   .
   return {}
 ```
-> the json object  should contain:
+* MSG: is the recieved question/message from a user.
+* USER: is the current logged in user.
+* PREDICTED_CMD: is the command-name you defined in your commands
+
+
+
+> the returned json object  should contain:
 > * `msg` for the end user to recieve.
 You also can include anything you thing is intresting for the end user, as an example in the [weather-module](https://github.com/jonasnapierski/weather-module) the object contains the temperature.
 
