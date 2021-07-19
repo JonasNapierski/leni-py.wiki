@@ -28,6 +28,22 @@ This information must be entered by hand.
  - [uuid]
  - [password_hash] must be a md5 hash
 
+# Login
+
+Any User can be logged in using the POST request on the following URL:
+```
+http://[host]:[port]/login
+```
+As the Body for the request chose:
+```
+{
+    "username": [username],
+    "password": [password_hash]
+}
+```
+
+
+
 # File 
 the new user must be saved under this path.
 ```
