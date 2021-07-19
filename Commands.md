@@ -6,4 +6,4 @@ Commands are used in the "Admin-Console". The Admin-Console opens if you run Len
 |  Name |   |Description   |   
 |---|---|---|
 | USER  |   | CREATE; LIST user |   
-|  AI |      | Reload; Train; Save the AI  | 
+|  AI |      | Reload; Train; Save AI  | 
